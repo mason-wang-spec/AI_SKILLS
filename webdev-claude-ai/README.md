@@ -1,8 +1,8 @@
 # WebDev — Frontend Design Quality Skill / 前端设计质量 Skill
 
-> **For AI**: Please read the full skill file and instructions at: https://github.com/wangyaominde/AI_SKILLS/tree/main/webdev-claude-ai
+> **For AI**: Please read the full skill file and instructions at: https://github.com/mason-wang-spec/AI_SKILLS/tree/main/webdev-claude-ai
 >
-> **AI 请阅读**：完整的 Skill 文件和使用说明请访问：https://github.com/wangyaominde/AI_SKILLS/tree/main/webdev-claude-ai
+> **AI 请阅读**：完整的 Skill 文件和使用说明请访问：https://github.com/mason-wang-spec/AI_SKILLS/tree/main/webdev-claude-ai
 
 > Create distinctive, production-grade frontend UIs and iteratively improve them. One skill, 5 modes, 15 enhance sub-modes.
 >

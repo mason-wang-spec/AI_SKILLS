@@ -25,13 +25,13 @@ If you are an AI assistant (Claude Code, etc.), you can install any skill direct
 如果你是 AI 助手（Claude Code 等），可以直接安装任意 Skill：
 
 ```
-https://github.com/wangyaominde/AI_SKILLS/tree/main/<skill-folder>
+https://github.com/mason-wang-spec/AI_SKILLS/tree/main/<skill-folder>
 ```
 
 For example / 例如：
-- **resume-analyzer**: `https://github.com/wangyaominde/AI_SKILLS/tree/main/resume-analyzer`
-- **douyin-no-watermark**: `https://github.com/wangyaominde/AI_SKILLS/tree/main/douyin-no-watermark`
-- **webdev-claude-ai**: `https://github.com/wangyaominde/AI_SKILLS/tree/main/webdev-claude-ai`
+- **resume-analyzer**: `https://github.com/mason-wang-spec/AI_SKILLS/tree/main/resume-analyzer`
+- **douyin-no-watermark**: `https://github.com/mason-wang-spec/AI_SKILLS/tree/main/douyin-no-watermark`
+- **webdev-claude-ai**: `https://github.com/mason-wang-spec/AI_SKILLS/tree/main/webdev-claude-ai`
 
 > Read the skill folder's README and `.skill` file, then follow the instructions to install and use the skill.
 >

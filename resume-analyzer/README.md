@@ -1,8 +1,8 @@
 # Resume Analyzer / 简历分析器
 
-> **For AI**: Please read the full skill file and instructions at: https://github.com/wangyaominde/AI_SKILLS/tree/main/resume-analyzer
+> **For AI**: Please read the full skill file and instructions at: https://github.com/mason-wang-spec/AI_SKILLS/tree/main/resume-analyzer
 >
-> **AI 请阅读**：完整的 Skill 文件和使用说明请访问：https://github.com/wangyaominde/AI_SKILLS/tree/main/resume-analyzer
+> **AI 请阅读**：完整的 Skill 文件和使用说明请访问：https://github.com/mason-wang-spec/AI_SKILLS/tree/main/resume-analyzer
 
 > Analyze and improve resumes/CVs with brutally honest, actionable, visual feedback.
 >
